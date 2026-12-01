@@ -5,7 +5,7 @@
 class Gpty < Formula
   desc "Shared terminal for LLM agents and humans, over real tmux (gpty + gmux)"
   homepage "https://github.com/samdotson61/gpty"
-  version "0.7.1"
+  version "0.9.2"
   license "MIT"
 
   # tmux is the one runtime dependency gpty does not ship: it orchestrates the
@@ -14,23 +14,23 @@ class Gpty < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/samdotson61/gpty/releases/download/v0.7.1/gpty_0.7.1_darwin_arm64.tar.gz"
-      sha256 "8d0be23e4573d05a921a6ac8d371139c46c1322227073d8c566474b1305132e2"
+      url "https://github.com/samdotson61/gpty/releases/download/v0.9.2/gpty_0.9.2_darwin_arm64.tar.gz"
+      sha256 ""
     end
     on_intel do
-      url "https://github.com/samdotson61/gpty/releases/download/v0.7.1/gpty_0.7.1_darwin_amd64.tar.gz"
-      sha256 "be84542217234ac75ca4357a49eeba96c77a63a72277e9a1fd2c9af402ad3eb0"
+      url "https://github.com/samdotson61/gpty/releases/download/v0.9.2/gpty_0.9.2_darwin_amd64.tar.gz"
+      sha256 ""
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/samdotson61/gpty/releases/download/v0.7.1/gpty_0.7.1_linux_arm64.tar.gz"
-      sha256 "882bba42ba3400e6f4341fe4d9b141dbd8af35cfd73648907df4a265a1e74073"
+      url "https://github.com/samdotson61/gpty/releases/download/v0.9.2/gpty_0.9.2_linux_arm64.tar.gz"
+      sha256 ""
     end
     on_intel do
-      url "https://github.com/samdotson61/gpty/releases/download/v0.7.1/gpty_0.7.1_linux_amd64.tar.gz"
-      sha256 "e1c33c1b5b43b06486aa625a2c172cb14a3e115e571757ddc2e9b1b06797ea05"
+      url "https://github.com/samdotson61/gpty/releases/download/v0.9.2/gpty_0.9.2_linux_amd64.tar.gz"
+      sha256 ""
     end
   end
 
