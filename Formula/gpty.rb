@@ -15,22 +15,22 @@ class Gpty < Formula
   on_macos do
     on_arm do
       url "https://github.com/samdotson61/gpty/releases/download/v0.9.2/gpty_0.9.2_darwin_arm64.tar.gz"
-      sha256 ""
+      sha256 "5278b018a6946b78ef0dc120449cbd4756f671b043cc4f435b8ee7855a93d3c7"
     end
     on_intel do
       url "https://github.com/samdotson61/gpty/releases/download/v0.9.2/gpty_0.9.2_darwin_amd64.tar.gz"
-      sha256 ""
+      sha256 "4026d4c87b541b19b1227713957fd1673e24e426bee02be1e5658ce407a8db33"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/samdotson61/gpty/releases/download/v0.9.2/gpty_0.9.2_linux_arm64.tar.gz"
-      sha256 ""
+      sha256 "b7dd3e925ee44ea4abd44e6dbd38e8ca4fc6d7019d5695b97f5f58f09d414f8e"
     end
     on_intel do
       url "https://github.com/samdotson61/gpty/releases/download/v0.9.2/gpty_0.9.2_linux_amd64.tar.gz"
-      sha256 ""
+      sha256 "1bfc1f0ceb3c1e7cf95978fd7bef1dc05c8402c5d220de09f122020cbbe0801b"
     end
   end
 
